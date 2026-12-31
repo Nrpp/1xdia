@@ -1,0 +1,7 @@
+{
+  "appId": "com.unoxdia.app",
+  "appName": "1xdía",
+  "webDir": "www",
+  "android": { "backgroundColor": "#0d0f14" },
+  "plugins": { "LocalNotifications": { "smallIcon": "ic_stat_1xdia", "iconColor": "#39ff88" } }
+}

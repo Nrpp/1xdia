@@ -1,0 +1,27 @@
+{
+  "name": "1xdia",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reto entre amigos: cada día una flexión más, con vídeo diario y conteo por cámara.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/*.test.js",
+    "build:www": "node scripts/build-www.mjs",
+    "android:sync": "npm run build:www && npx cap sync android",
+    "android:apk": "npm run android:sync && cd android && ./gradlew assembleRelease && cd .. && mkdir -p dist && cp android/app/build/outputs/apk/release/app-release.apk dist/1xdia.apk && echo 'APK en dist/1xdia.apk'"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@capacitor-community/text-to-speech": "^6.1.0",
+    "@capacitor/android": "^7.6.11",
+    "@capacitor/app": "^7.1.2",
+    "@capacitor/core": "^7.6.11",
+    "@capacitor/local-notifications": "^7.0.7",
+    "@capacitor/share": "^7.0.4",
+    "@mediapipe/tasks-vision": "^0.10.14",
+    "@supabase/supabase-js": "^2.121.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.6.11"
+  }
+}

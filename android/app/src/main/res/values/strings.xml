@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">1xdía</string>
+    <string name="title_activity_main">1xdía</string>
+    <string name="package_name">com.unoxdia.app</string>
+    <string name="custom_url_scheme">com.unoxdia.app</string>
+</resources>
